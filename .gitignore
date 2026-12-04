@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/
+mini_speech_commands.zip
+.DS_Store
